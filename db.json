@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": 2,
+      "title": "Quần nỉ 2025",
+      "quantity": 45,
+      "imageUrl": "https://product.hstatic.net/200000690725/product/1919f653-adbf-4171-9302-8e857c103d59_bce4a23d192f430e8be21361859e674f_master.jpg",
+      "category": "Quần"
+    },
+    {
+      "title": "chinhpd5 update",
+      "quantity": "100",
+      "imageUrl": "https://cdn.hoanghamobile.com/i/previewV2/Uploads/2024/11/16/mac-m1-ghi-1.png",
+      "category": "Tablet",
+      "id": 3
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@gmail.com",
+      "password": "$2a$10$0PGbJ7CqHLY0V7MYJs.6euXWbIB.TsBW/1CjE1B54eOLMfhI7a7eq",
+      "name": "admin",
+      "id": 1
+    },
+    {
+      "email": "chinhpd5@fpt.edu.vn",
+      "password": "$2a$10$iznamQKZej9cuFFf.qHwKO7QZKvwFV5lplzcr6FhJV5/sUqqVEVri",
+      "id": 2
+    },
+    {
+      "email": "chinhpd51@fpt.edu.vn",
+      "password": "$2a$10$RyCBRFAEOmRpyKIZx/Z24uvY9c4LiY4O6OUzHdwgQxWmaXOfOcXkS",
+      "id": 3
+    }
+  ]
+}
